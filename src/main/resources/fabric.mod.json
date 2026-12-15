@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "aurora",
+  "version": "${version}",
+  "name": "Aurora Visual Client",
+  "description": "A premium, purely visual customization client: animations, sky, HUD, Spotify, floating text and themes. No gameplay advantages.",
+  "authors": ["You"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["dev.aurora.client.AuroraClient"]
+  },
+  "mixins": ["aurora.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
